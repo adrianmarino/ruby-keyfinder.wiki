@@ -1,14 +1,14 @@
 # Requisites
 1. Install wine emulator:
-  * Debian 
+  * Debian:
       ```
       $ sudo apt-get install wine
       ```
-  * Arch
+  * Arch:
       ```      
       $ pacman -S wine
       ```
-2. Fix youtube_dl gem runing next command
+2. Fix youtube_dl gem runing next command:
     ```
     $ ./fix_youtube_dl_gem
     ```
