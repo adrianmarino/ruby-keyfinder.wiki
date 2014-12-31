@@ -19,7 +19,7 @@
 
 To fast requisites installation run (Only for Debian): 
 ```
-$ bash install_requisites 
+$ ./install_requisites 
 ```
 
 # Test
