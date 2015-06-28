@@ -2,7 +2,7 @@
 This gem allow determitate the key of a youtube video by the id of the video.
 Look at the next test, to understand how it works:
 
-```
+```Ruby
 class KeyFinderServiceTest < Test::Unit::TestCase
   def test_get_key_a_ha_take_on_me_video
     # Prepare
